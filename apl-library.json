@@ -1,20 +1,20 @@
 {
-  "name": "mtools",
-  "package": "mtools",
-  "version": "1.0.0",
-  "title": "مكتبة mtools — مكتبة mtools للغة APL للغة APL",
-  "description": "مكتبة mtools للغة APL. كلمات عربية للغة APL تلف حزمة mtools.",
-  "entry": "mtools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mtools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mtools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mtools"
+ "name": "mtools",
+ "package": "mtools",
+ "version": "1.0.0",
+ "title": "مكتبة mtools للغة APL",
+ "description": "مكتبة mtools للغة APL. كلمات عربية للغة APL تلف حزمة mtools.",
+ "entry": "mtools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mtools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mtools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mtools"
 }
